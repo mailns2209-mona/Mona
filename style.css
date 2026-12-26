@@ -24,3 +24,9 @@ body.site-page{margin:0;min-height:100vh;background:var(--paper);color:var(--ink
 
 html{scroll-padding-top:100px}
 
+
+.game-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.game-tabs a{text-decoration:none;color:#17324d;background:white;border:1px solid #cbded6;padding:9px 15px;border-radius:8px;font-size:14px;font-weight:700}
+.game-tabs a.selected{background:#267d82;color:#fff;border-color:#267d82}
+.game-tabs a:focus-visible{outline:3px solid #e9aa5b;outline-offset:2px}
+@media(max-width:520px){.game-tabs{margin-bottom:16px}.game-tabs a{font-size:12px;padding:8px 10px}}
